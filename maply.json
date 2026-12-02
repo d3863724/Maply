@@ -1,1 +1,14 @@
-{}
+{
+  "backendUrls": [
+    "http://djiboutitravel-zxrxv.icu",
+    "https://jolly-grass-ed68.rezahtz5.workers.dev",
+    "https://weathered-lake-5c7a.ashot8028.workers.dev",
+    "https://dark-cherry-fdd2.mojgan-farah1986.workers.dev",
+    "https://bitter-hat-1a38.babohlov.workers.dev",
+    "http://216.133.159.16:8081"
+  ],
+  "resistanceUrl": [
+    "https://raw.githubusercontent.com/d3863724/Maple/main/Maple.json"
+  ],
+  "validationPeriod": 180000
+}
