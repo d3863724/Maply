@@ -2,7 +2,8 @@
   "backendUrls": [
     "http://djiboutitravel-zxrxv.icu",
     "https://bitter-hat-1a38.babohlov.workers.dev",
-    "http://216.133.159.16:8081"
+    "http://216.133.159.16:8081",
+    "http://216.133.159.160:8081"
   ],
   "resistanceUrl": [
     "https://raw.githubusercontent.com/d3863724/Maple/main/Maple.json"
